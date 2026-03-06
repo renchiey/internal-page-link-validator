@@ -5,6 +5,8 @@ build/
 dist/
 wheels/
 *.egg-info
+results.json
+cache.json
 
 # Virtual environments
 .venv
