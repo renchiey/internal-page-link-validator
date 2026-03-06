@@ -20,6 +20,8 @@ uv run main.py https://jefferydkshver.ddev.site --filter global-en
 uv run main.py https://jefferydkshver.ddev.site --filter global-en --filter in-en
 ```
 
+If an error is returned when trying to run the script, ensure that both the **cache.json** and **results.json** is deleted then try running again.
+
 ## Options
 
 - `url` (required): The starting URL to validate links from
